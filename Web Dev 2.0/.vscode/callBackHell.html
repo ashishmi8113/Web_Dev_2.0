@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            transition: 2s background-color;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Call Back Hell :-)</h1>
+    </div>
+
+
+
+    <script>
+        // // document.body.style.backgroundColor='red';
+        // setTimeout(() => {
+        //     document.body.style.backgroundColor='blue';
+        //     setTimeout(() => {
+        //         document.body.style.backgroundColor='pink';
+        //         setTimeout(() => {
+        //             document.body.style.backgroundColor='yellow';
+        //             setTimeout(() => {
+        //                 document.body.style.backgroundColor='green';
+        //                 setTimeout(() => {
+        //                     document.body.style.backgroundColor='orange';
+        //                     setTimeout(() => {
+        //                         document.body.style.backgroundColor='white';
+        //                     }, 2000);
+        //                 }, 2000);
+        //             }, 2000);
+        //         }, 2000);
+        //     }, 2000);
+        // }, 2000);
+
+
+
+        const delayColourChange=function(newColor,delay,doNext){
+            setTimeout(()=>{
+                document.body.style.backgroundColor=newColor;
+                doNext();
+            },delay)
+        }
+
+        delayColourChange('red',1000,()=>{
+            delayColourChange('green',1000,()=>{
+                delayColourChange('yellow',1000);
+            });
+        });
+
+    </script>
+</body>
+</html>

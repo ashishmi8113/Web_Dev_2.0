@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice JS</title>
+    <style>
+        h1{
+            color: red;
+            font-size: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container1">
+            <h1>Ashish Mishra</h1>
+        </div>
+    </header>
+    <main>
+        <div class="containerMain">
+            <p>Lorem ipsum dolor sit amet consectetur 
+            Laborum maxime accusamus, ab voluptatibus fugiat voluptates quae animi optio dolorem natus sapiente ipsa saepe consectetur, hic nesciunt pariatur voluptas illum? perspiciatis blanditiis reprehenderit cum soluta adipisci excepturi labore consequuntur, ulsam.</p>
+            <p>hii</p>
+
+            <form action="">
+                <p>
+                    <label for="fname">First Name </label>
+                    <input type="text" name="fname" id="fname">
+                </p>
+                <p>
+                    <label for="lname">Last Name </label>
+                    <input type="text" name="lname" id="lname">
+                </p>
+                <p>
+                    <!-- <button type="submit">Submit</button>
+                    <button type="reset">Clear</button> -->
+                </p>
+            </form>
+            <div class="conatinersec">
+                <section>
+                    <p id="paraBtn">
+                        <button> Complete Submit</button>
+                    </p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // const form=document.querySelector('form');
+        // form.addEventListener(submit,function(e))
+        const h1=document.createElement('H1');
+        h1.innerText="Ashish Mishra";
+        const s1=document.querySelector('button[type="submit"]');
+        const s2=document.querySelector('button[type="reset"]');
+        // s1.insertAdjacentElement("beforebegin",h1);
+        // const parent=s1.parentElement;
+        // s1.remove();
+        // s2.addEventListener('dblclick',(e)=>{
+        //     alert("F*ck You !!!");
+        // },{once:true})
+        const form=document.querySelector('form');
+        const input=document.querySelector('input');
+        const btn=document.querySelector('button');
+        const sec=document.querySelector('section');
+        const p=document.querySelector('#paraBtn');
+        // form.addEventListener('submit',function(e){
+        //     e.preventDefault();
+        //     const name=input.value;
+        //     const newli=document.createElement('LI');
+        //     newli.innerText=name;
+        //     s2.insertAdjacentElement("afterend",newli);
+        //     input.value="";
+
+        // })
+        // input.addEventListener('keydown',(e)=>{
+        //     console.log(e.key);
+        //     console.log(e.code);
+        // })
+        btn.addEventListener('click',(e)=>{
+            document.body.style.backgroundColor='yellow';
+            e.stopPropagation();
+        })
+        p.addEventListener('click',(e)=>{
+            document.body.style.backgroundColor='orange';
+        })
+        sec.addEventListener('click',(e)=>{
+            document.body.style.backgroundColor='pink';
+        })
+
+
+
+
+
+
+
+
+        </script>
+</body>
+</html>

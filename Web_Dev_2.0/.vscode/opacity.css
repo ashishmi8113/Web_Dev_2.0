@@ -1,0 +1,16 @@
+section{
+    background-color: red;
+    width: 400px;
+    height: 400px;
+}
+.rgba{
+    background-color: rgba(0, 21, 66, 0.8);
+    width: 100px;
+    height: 100px;
+    color: white;
+}
+.opa{
+    background-color: yellow;
+    opacity: 0.5;
+    color: white;
+}

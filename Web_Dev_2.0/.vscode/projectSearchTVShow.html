@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Search TV Shows</h1>
+        <form  id="searchForm">
+            <input type="text" name="tvShowQuery" id="tvshow" placeholder="Ex: Money Heist">
+            <button type="submit">Search</button>
+            
+        </form>
+    </div>
+    
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script>
+        const formA=document.querySelector('#searchForm');
+        const input=document.querySelector('input');
+        formA.addEventListener('submit', async(e)=>{
+            e.preventDefault();
+            // console.dir(formA);
+            const searchMovie=formA.elements.tvShowQuery.value;
+            const res=await axios.get(`https://api.tvmaze.com/search/shows?q=${searchMovie}`);
+            console.log(res.data);
+            const img=document.createElement('IMG');
+            img.src=res.data[0].show.image.medium;
+            document.body.append(img);
+            makeImages()
+            
+        })
+        // const axiosFunc=async(searchMovie)=>{
+        // }
+        const makeImages=(shows)=>{
+            for(let show of shows){
+
+            }
+        }
+    </script>
+</body>
+</html>

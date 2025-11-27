@@ -1,0 +1,54 @@
+.per {
+    background-color: purple;
+    width: 400px;
+    height: 400px;
+}
+
+.per>div{
+    background-color: red;
+    width: 50%;
+    height: 50%;
+}
+
+.h1per{
+    font-size: 40px;
+    border: 2px solid darkblue;
+    line-height: 200%;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h2{
+    font-size: 2em;
+}
+.h1em{
+
+}
+.em{
+    font-size: 50px;
+}
+.em>p{
+    font-size: 0.5em;
+}
+
+button{
+    font-size: 0.5em;
+    border-radius: 0.5em;
+}
+
+.em>div{
+
+}

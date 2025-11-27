@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async</title>
+</head>
+<body>
+    <div class="container">
+        <h1>ASYNC function !!!!</h1>
+    </div>
+
+
+    <script>
+        const login=async(username,password)=>{
+            if(!username|| !password){
+                throw "Missing Credentials !!!";
+            }
+            else if(username==='ashishMishra' && password===123456){
+                return "Logged IN";
+            }
+            else{
+                throw "Something Went Wrong";
+            }
+        }
+
+        login("ashishMshra",123456)
+            .then((data)=>{
+                console.log(data);
+            })
+            .catch((data)=>{
+                console.log(data);
+            })
+    </script>
+</body>
+</html>

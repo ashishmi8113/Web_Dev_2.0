@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Funny Jokes !!</h1>
+        <button type="submit">Get New Jokes</button>
+        <ul id="jokes">
+
+        </ul>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <script>
+        // const ulJokes=document.querySelector('#jokes');
+        // const button=document.querySelector('button');
+        // const getDadJokes=async()=>{
+            //     const headerPart={headers:{Accept:'application/json'}};
+        //     const res=await axios.get('https://icanhazdadjoke.com/',headerPart);
+        //     console.log(res.data.joke);
+        //     const newLi=document.createElement('LI');
+        //     newLi.innerText=res.data.joke;
+        //     ulJokes.append(newLi);
+        
+        // }
+        // getDadJokes();
+
+
+
+
+
+
+
+
+        const ulJokes=document.querySelector('#jokes');
+        const button=document.querySelector('button');
+        button.addEventListener('click',async(e)=>{
+            try{
+                const headerPart={headers:{Accept:'application/json'}};
+                const res=await axios.get('https://icanhazdadjoke.com/',headerPart);
+                const newLi=document.createElement('LI');
+                console.log(res.data.joke);
+                newLi.innerText=res.data.joke;
+                ulJokes.append(newLi);
+            } catch(e){
+                const newLi=document.createElement('LI');
+                console.log("Error While Fetching the Data !!",e);
+                newLi.innerText="Error While Fetching the Data !!";
+                ulJokes.append(newLi);
+            }
+        })
+    </script>
+</body>
+</html>

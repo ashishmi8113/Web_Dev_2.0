@@ -1,0 +1,42 @@
+div{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    display: inline-block;
+    margin: 30px;
+}
+
+.static .middle{
+    background-color: yellow;
+    position: static;
+    top: 20px;
+}
+.relative .middle{
+    background-color: darkmagenta;
+    position: relative;
+    top: 30px;
+    left: 50px;
+}
+.absolute{
+    position: relative;
+}
+.absolute .middle{
+    background-color: darkblue;
+    position: absolute;
+    top: 30px;
+}
+.fixed .middle{
+    background-color: gray;
+    position: fixed;
+    top: 10px;
+    left: 600px;
+}
+
+/*NOT WORKING*/
+/* .sticky .middle{
+    background-color: rgb(171, 206, 171);
+    position: -webkit-sticky;
+    position: sticky;
+    top: 20px;
+    
+} */

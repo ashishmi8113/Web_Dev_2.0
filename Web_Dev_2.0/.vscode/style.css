@@ -1,0 +1,36 @@
+body{
+    background-color: #cc55ee;
+}
+h1{
+    color: purple;
+    background-color: cyan;
+    text-align: center;
+    text-decoration: red underline wavy;
+    letter-spacing: 10px;
+}
+button{
+    color: aqua;
+    background-color: black;
+}
+.txt{
+    text-align: center;
+    line-height: 1.5;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border: 2px solid black;
+    margin: 2px;
+    box-sizing: border-box;
+    padding: 14px;
+    border-radius: 15px;
+}
+a{
+    text-decoration: none; 
+    color: darkblue;
+}
+button:hover{
+    color: black;
+    background-color: red;
+    cursor: pointer;
+}
+button::after{
+    color: yellow;
+}

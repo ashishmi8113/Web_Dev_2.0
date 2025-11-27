@@ -1,0 +1,38 @@
+
+.container{
+    background-color: rgba(36, 71, 82, 0.699);
+    width: 1500px;
+    height: 500px;
+    padding: 10px;
+    text-align: center;
+}
+input{
+    text-align: center;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+h1{
+    color: darkred;
+    background-color: aqua;
+}
+
+button{
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: lightblue;
+    margin: 5px;
+    padding: 5px;
+    /* transition: 1s ease-in; */
+}
+button:hover{
+    color: rgb(255, 0, 0);
+    background-color: rgb(119, 226, 160);
+
+
+    
+}
+/* img{
+    position: relative;
+} */

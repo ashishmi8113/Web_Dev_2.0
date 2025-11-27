@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radio</title>
+</head>
+<body>
+    <main>
+        <form action="ser.php">
+            <label for="agree">I Agree </label>
+            <input type="checkbox" name="checkAgree" id="agree" required>
+            <div class="rd">
+                <label for="male">Male </label>
+                <input type="radio" name="gen" id="male" value="male">
+                <label for="female">Female </label>
+                <input type="radio" name="gen" id="female" value="female">
+            </div>
+            <div>
+                <label for="pay">Select : </label>
+                <select name="pay" id="pay">
+                    <option value="">--Payment Mode--</option>
+                    <option value="onl" selected>Online</option>
+                    <option value="ofl">Ofline</option>
+                </select>
+            </div>
+            <input type="range" name="range" id="range">
+            <button type="submit">Submit</button>
+            <textarea name="addres" id="addres" cols="30" rows="5" placeholder="Enter the Address" minlength="5" maxlength="20"></textarea>
+
+        </form>
+    </main>
+</body>
+</html>

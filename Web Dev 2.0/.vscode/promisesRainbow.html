@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rainbow</title>
+    <style>
+        body{
+            transition: 1s;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Rainbow</h1>
+    </div>
+
+
+    <script>
+        
+        // const makeRainbow=(newColor,delay)=>{
+        //     return new Promise((resolve,rejected)=>{
+        //         setTimeout(() => {
+        //             document.body.style.backgroundColor=newColor; 
+        //             resolve();       
+        //         }, delay);
+        //     })
+        // }
+        
+        // const p1=makeRainbow('red',2000)
+        //     .then(()=>{
+        //         return makeRainbow('green',2000)
+        //     })
+        //     .then(()=>{
+        //         return makeRainbow('orange',2000)
+        //     })
+        //     .then(()=>{
+        //         return makeRainbow('blue',2000)
+        //     })
+        //     .then(()=>{
+        //         return makeRainbow('pink',2000)
+        //     })
+        //     .then(()=>{
+        //         return makeRainbow('violet',2000)
+        //     })
+        
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        const makeRainbow=async(newColor,delay)=>{
+                return new Promise((resolve,rejected)=>{
+                    setTimeout(() => {
+                        document.body.style.backgroundColor=newColor;
+                        resolve();
+                    }, delay);
+                }) 
+        }
+
+        async function RainbowColorChange(){
+            await makeRainbow('red',2000);
+            await makeRainbow('pink',2000);
+            await makeRainbow('orange',2000);
+            return "and All Set";
+        }
+        async function printRainbow(){
+            await RainbowColorChange();
+            console.log("and All Set !!");
+        }
+        printRainbow();
+
+
+    </script>
+</body>
+</html>

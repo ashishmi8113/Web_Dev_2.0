@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promises</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Promises :-)</h1>
+    </div>
+
+
+    <script>
+        // // CALL BACL HELL EXAMPLE :-
+        
+        
+        // const fakeReuest=(url,success,failure)=>{
+        //     const delay=Math.floor(Math.random()*4500)+1;
+        //     console.log(parseInt(delay));
+        //     setTimeout(() => {
+        //         if(delay>4000){
+        //             failure("Connection Time Out !!!");
+        //         }
+        //         else{
+        //             success(`Here is your Fake data from ${url}`);
+        //         }
+        //     }, delay);
+        // }
+
+        // fakeReuest("AllRounder/1",(successCode)=>{
+        //     console.log("IT Worked");
+        //     console.log(successCode);
+        //     fakeReuest("AllRounder/2",(successCode)=>{
+        //         console.log("We did it Again 2!!");
+        //         console.log(successCode);
+        //         fakeReuest("AllRounder/3",(successCode)=>{
+        //             console.log("We did it 3 !!!!");
+        //             console.log(successCode);
+        //         },(failureCode)=>{
+        //             console.log("Error 3 !!!")
+        //             console.log(failureCode);
+        //         })
+        //     },(failureCode)=>{
+        //         console.log("Error 2");
+        //         console.log(failureCode);
+        //     })
+
+        // },(failureCode)=>{
+        //     console.log("Error !!!");
+        //     console.log(failureCode);
+        // })
+
+
+
+
+
+
+
+
+
+
+
+
+        // // PROMISES EXAMPLE :- 
+
+        const fakeReuest2=(url)=>{
+            return new Promise((success,failure)=>{
+                const delay=Math.floor(Math.random()*4500)+500;
+                console.log(delay);
+                setTimeout(() => {
+                    if(delay>4500){
+                        failure("Connection Timeout !");
+                    }
+                    else{
+                        success(`Here is Your Fake data from ${url}`);
+                    }
+                }, delay);
+            })
+        }
+
+
+        // fakeReuest2("RoadBlock/1")
+        //     .then((successCode)=>{
+        //         console.log("IT Worked !!");
+        //         console.log(successCode)
+        //         fakeReuest2("RoadBlock/2")
+        //             .then((successCode)=>{
+        //                 console.log("We Did It Again !!")
+        //                 console.log(successCode);
+        //             })
+        //             .catch((failureCode)=>{
+        //                 console.log("Error 2 !!!")
+        //                 console.log(failureCode);
+        //             })
+        //     })
+        //     .catch((failureCode)=>{
+        //         console.log("Error !!!");
+        //         console.log(failureCode);
+        //     })
+
+
+
+
+
+
+        // // BETTER WAY TO CALL PROMISES ;
+
+        fakeReuest2("roadblock/hero/1")
+            .then((sc)=>{
+                console.log("IT Worked !!");
+                console.log(sc);
+                return fakeReuest2("roadblock/hero/2")
+            })
+            .then((sc)=>{
+                console.log("We Did it Again !!");
+                console.log(sc);
+                return fakeReuest2("roadblock/hero/3")
+            })
+            .then((sc)=>{
+                console.log("We Did it again 3 !!");
+                console.log(sc);
+            })
+            .catch((fc)=>{
+                console.log("An Error is generated !!!");
+                console.log(fc);
+            })
+    </script>
+</body>
+</html>
